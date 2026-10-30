@@ -1,0 +1,159 @@
+{
+  "rows": 41188,
+  "base_rate": 0.1127,
+  "rate_first_half": 0.0468,
+  "rate_last_20pct": 0.3083,
+  "euribor_first_half_mean": 4.92,
+  "euribor_last_20pct_mean": 1.03,
+  "rate_by_euribor_band": {
+    "<1%": {
+      "rate": 0.457,
+      "n": 3908
+    },
+    "1-2%": {
+      "rate": 0.158,
+      "n": 9590
+    },
+    "2-4%": {
+      "rate": 0.0714,
+      "n": 14
+    },
+    ">4%": {
+      "rate": 0.0483,
+      "n": 27676
+    }
+  },
+  "rate_by_poutcome": {
+    "nonexistent": {
+      "rate": 0.0883,
+      "n": 35563
+    },
+    "failure": {
+      "rate": 0.1423,
+      "n": 4252
+    },
+    "success": {
+      "rate": 0.6511,
+      "n": 1373
+    }
+  },
+  "rate_by_job": {
+    "blue-collar": {
+      "rate": 0.0689,
+      "n": 9254
+    },
+    "services": {
+      "rate": 0.0814,
+      "n": 3969
+    },
+    "entrepreneur": {
+      "rate": 0.0852,
+      "n": 1456
+    },
+    "housemaid": {
+      "rate": 0.1,
+      "n": 1060
+    },
+    "self-employed": {
+      "rate": 0.1049,
+      "n": 1421
+    },
+    "technician": {
+      "rate": 0.1083,
+      "n": 6743
+    },
+    "unknown": {
+      "rate": 0.1121,
+      "n": 330
+    },
+    "management": {
+      "rate": 0.1122,
+      "n": 2924
+    },
+    "admin.": {
+      "rate": 0.1297,
+      "n": 10422
+    },
+    "unemployed": {
+      "rate": 0.142,
+      "n": 1014
+    },
+    "retired": {
+      "rate": 0.2523,
+      "n": 1720
+    },
+    "student": {
+      "rate": 0.3143,
+      "n": 875
+    }
+  },
+  "rate_by_calls_this_campaign": {
+    "1": {
+      "rate": 0.1304,
+      "n": 17642
+    },
+    "2": {
+      "rate": 0.1146,
+      "n": 10570
+    },
+    "3": {
+      "rate": 0.1075,
+      "n": 5341
+    },
+    "4": {
+      "rate": 0.0939,
+      "n": 2651
+    },
+    "5": {
+      "rate": 0.075,
+      "n": 1599
+    },
+    "6": {
+      "rate": 0.0766,
+      "n": 979
+    },
+    "7": {
+      "rate": 0.0604,
+      "n": 629
+    },
+    "8": {
+      "rate": 0.0425,
+      "n": 400
+    },
+    "9": {
+      "rate": 0.0601,
+      "n": 283
+    },
+    "10": {
+      "rate": 0.0356,
+      "n": 1094
+    }
+  },
+  "train_rows": 32950,
+  "test_rows": 8238,
+  "auc_with_duration_leak": 0.8004,
+  "Logistic regression_test_auc": 0.7034,
+  "Logistic regression_test_pr_auc": 0.5086,
+  "LightGBM_test_auc": 0.6573,
+  "LightGBM_test_pr_auc": 0.4552,
+  "test_base_rate": 0.3083,
+  "LightGBM_random_split_auc": 0.8056,
+  "LightGBM_client_only_test_auc": 0.6805,
+  "best_model": "Logistic regression",
+  "gains_top10": 0.2031,
+  "precision_top10": 0.627,
+  "gains_top20": 0.3744,
+  "precision_top20": 0.5774,
+  "gains_top30": 0.5193,
+  "precision_top30": 0.5338,
+  "gains_top50": 0.713,
+  "precision_top50": 0.4397,
+  "lift_top10": 2.03,
+  "top_features": {
+    "previously_contacted": 0.1476,
+    "nr_employed": 0.1465,
+    "month": 0.0696,
+    "emp_var_rate": 0.068,
+    "job": 0.0098
+  }
+}

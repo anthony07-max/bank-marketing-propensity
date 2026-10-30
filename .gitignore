@@ -1,0 +1,7 @@
+.venv/
+venv/
+data/raw/
+__pycache__/
+*.joblib
+.DS_Store
+data/processed/bank_clean.csv
